@@ -228,3 +228,13 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Decensat.org deployment record
+
+*Added 2026-12-10, at the founder's direction — the deployment facts of record for the Decensat.org build, captured here so the later build-out and improvement of the front end starts from them.*
+
+- **Front-end UI (staging):** https://decensat-dao.vercel.app/ — the Decensat.org front end deployed at Vercel.
+- **Client-side administrative console:** https://decentdao-admin.vercel.app/ — Rohan Singla's May 2025 staging of the client-side (user-side) admin, committed under the founder's direction; its code lives in DEVBUILDSTACK/decentdao-admin. This is the console where contributors and affiliates see their impact. It is a client-side console, **not** a team administrative panel — the team panel is the internal 456iP project team's console, a different artifact.
+- **The foundation:** https://decensat.org
+- **Provenance:** Rohan Singla completed the Decensat.org staging between April and May 2025, by the end of May 2025.
+- **The pathway:** this deployment is the client-side base for the Decensat.org build-out under the grant pathway declared in the owners' IP assets (DEVBUILDSTACK/ip-assets-and-structure, folder `456ip-impact-initiatives/decensat-org-grant-pathway/`).
